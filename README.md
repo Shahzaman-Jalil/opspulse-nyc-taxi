@@ -1,9 +1,13 @@
 # 🚖 OpsPulse — NYC Taxi ETL Pipeline
-
 ![Python](https://img.shields.io/badge/Python-3.13-blue)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-16-blue)
 ![Pandas](https://img.shields.io/badge/Pandas-2.3-green)
 ![pytest](https://img.shields.io/badge/pytest-passing-brightgreen)
+
+## 📓 Main Notebook
+[▶ View NYC Taxi ETL Pipeline](nyc_taxi.ipynb)
+
+---
 
 ## 📌 Project Overview
 An end-to-end ETL pipeline built on the **NYC Yellow Taxi Trip Dataset (January 2024)** containing **2.8 million rows** of real-world trip data.
@@ -26,7 +30,6 @@ Raw Parquet File
 ---
 
 ## ⚙️ Tech Stack
-
 | Tool | Purpose |
 |------|---------|
 | Python 3.13 | Core programming language |
@@ -58,7 +61,6 @@ Raw Parquet File
 ---
 
 ## 📊 SQL Analytics Queries
-
 10 analytics queries written covering:
 - Aggregations — `COUNT`, `AVG`, `SUM`, `GROUP BY`
 - Window Functions — `RANK`, `ROW_NUMBER`, `LAG`, `NTILE`
@@ -120,7 +122,6 @@ pytest test_nyc_taxi.py -v
 ---
 
 ## 📈 Key Insights
-
 | Payment Type | Total Trips | Avg Fare |
 |---|---|---|
 | Credit Card (1) | 2,298,390 | $18.38 |
